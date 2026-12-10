@@ -1,0 +1,33 @@
+{
+  "version": "0.3.1",
+  "description": "Share secrets with local AI coding agents without pasting them into chat",
+  "homepage": "https://github.com/RoyRoki/anv-cli",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/RoyRoki/anv-cli/releases/download/v0.3.1/anv-windows-amd64.zip",
+      "hash": "52509af37abbcbc76bf11dd3e39bec0cfc35c91ebbb177477ccc0d7d6329cef4"
+    },
+    "arm64": {
+      "url": "https://github.com/RoyRoki/anv-cli/releases/download/v0.3.1/anv-windows-arm64.zip",
+      "hash": "9ed3cf9608d2b081db59ce7874ef3fcd01763124accff9558065740ee723980c"
+    }
+  },
+  "bin": "anv.exe",
+  "checkver": {
+    "github": "https://github.com/RoyRoki/anv-cli"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/RoyRoki/anv-cli/releases/download/v$version/anv-windows-amd64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/RoyRoki/anv-cli/releases/download/v$version/anv-windows-arm64.zip"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS"
+    }
+  }
+}
